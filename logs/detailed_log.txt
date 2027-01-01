@@ -1,0 +1,2913 @@
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Signals initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Backup manager initialised
+Translation manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	First startup detected, set parameter to False
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+
+Signals initialised
+Data manager initialised
+Settings manager initialised
+Translation manager initialised
+Backup manager initialised
+Created QApplication
+Rendered window
+Checking if first startup ...
+	No first startup detected
+Application exited
+
+

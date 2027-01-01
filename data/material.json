@@ -1,0 +1,138 @@
+{
+    "data_format": "V1.1",
+    "blades": [
+        {
+            "id": 1,
+            "manufacturer": "DONIC",
+            "name": "Defplay Inner Carbon",
+            "gripshape": "concave",
+            "playtime": 11400,
+            "notes": ""
+        },
+        {
+            "id": 2,
+            "manufacturer": "TIBHAR",
+            "name": "Allround Premium",
+            "gripshape": "concave",
+            "playtime": 25700,
+            "notes": ""
+        },
+        {
+            "id": 3,
+            "manufacturer": "Der Materialspezialist",
+            "name": "Wizard Fire",
+            "gripshape": "concave",
+            "playtime": 0,
+            "notes": "Super leicht (65 g)"
+        }
+    ],
+    "rubbers": [
+        {
+            "id": 1,
+            "manufacturer": "DONIC",
+            "name": "Quattro",
+            "color": "red",
+            "sponge_thickness": "2.0",
+            "playtime": 13400,
+            "notes": ""
+        },
+        {
+            "id": 2,
+            "manufacturer": "DONIC",
+            "name": "Quattro",
+            "color": "black",
+            "sponge_thickness": "1.8",
+            "playtime": 13400,
+            "notes": ""
+        },
+        {
+            "id": 3,
+            "manufacturer": "DONIC",
+            "name": "Slice CD",
+            "color": "red",
+            "sponge_thickness": "1.7",
+            "playtime": 11400,
+            "notes": ""
+        },
+        {
+            "id": 4,
+            "manufacturer": "DONIC",
+            "name": "Slice CS",
+            "color": "black",
+            "sponge_thickness": "1.5",
+            "playtime": 11400,
+            "notes": ""
+        },
+        {
+            "id": 5,
+            "manufacturer": "GEWO",
+            "name": "Neoflex eFT 45",
+            "color": "green",
+            "sponge_thickness": "2.1",
+            "playtime": 12300,
+            "notes": ""
+        },
+        {
+            "id": 6,
+            "manufacturer": "Sauer & Tröger",
+            "name": "Hellfire X",
+            "color": "black",
+            "sponge_thickness": "OX",
+            "playtime": 12300,
+            "notes": "Sehr starker Störeffekt\nNicht für Angriffe geeignet"
+        },
+        {
+            "id": 7,
+            "manufacturer": "Yasaka",
+            "name": "Rakza Z",
+            "color": "black",
+            "sponge_thickness": "2.0",
+            "playtime": 0,
+            "notes": ""
+        },
+        {
+            "id": 8,
+            "manufacturer": "Sauer & Tröger",
+            "name": "Hellfire X Spezial",
+            "color": "purple",
+            "sponge_thickness": "OX",
+            "playtime": 0,
+            "notes": ""
+        },
+        {
+            "id": 9,
+            "manufacturer": "Friendship",
+            "name": "729 FX Super Soft",
+            "color": "red",
+            "sponge_thickness": "2.0",
+            "playtime": 0,
+            "notes": ""
+        }
+    ],
+    "rackets": [
+        {
+            "id": 1,
+            "name": "Carbo-Def",
+            "blade_id": 1,
+            "forehand_rubber_id": 3,
+            "backhand_rubber_id": 4,
+            "notes": "Etwas zu schwer;\nvergrößertes Schlägerblatt"
+        },
+        {
+            "id": 2,
+            "name": "Allround-Noppe",
+            "blade_id": 2,
+            "forehand_rubber_id": 9,
+            "backhand_rubber_id": 6,
+            "notes": "Angenehm leicht, RH tendenziell minimal zu schnell"
+        },
+        {
+            "id": 3,
+            "name": "Ultimate Pimple",
+            "blade_id": 3,
+            "forehand_rubber_id": 7,
+            "backhand_rubber_id": 8,
+            "notes": ""
+        }
+    ]
+}

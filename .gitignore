@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDEs / Editor settings
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build output (z. B. PyInstaller)
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# Backup-Files
+backup/
+
+# EXE batch file
+pack_exe.bat
+
+# Cache
+.cache/
+
+# Optional: Editor-Backups
+*~
+*.swp

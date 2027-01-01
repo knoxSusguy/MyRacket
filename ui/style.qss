@@ -1,0 +1,283 @@
+QMainWindow {
+    background-color: #1e1e1e;
+}
+
+QWidget {
+    background-color: #1e1e1e;
+    color: white;
+    font-size: 10.5pt;
+}
+
+QWidget#Sidebar {
+    background-color: #222222;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+QWidget#dataWidget {
+    background-color: #222222;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+QFrame#dataWidgetSeparator {
+    background-color: #333333;
+    border: none;
+}
+
+QPushButton {
+    background-color: #2d2d2d;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+QPushButton:disabled {
+    background-color: #2a2a2a;
+    color: #666666;
+}
+
+QPushButton:hover {
+    background-color: #404040;
+}
+
+QLabel#title {
+    font-size: 24px;
+    font-weight: bold;
+    background-color: none;
+}
+
+QLabel#subTitle {
+    font-size: 22px;
+    font-weight: bold;
+    background-color: none;
+}
+
+QLabel#greeting {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+QLabel#VersionLabel {
+    background-color: none;
+    padding: 0px;
+}
+
+QPushButton#tabButton {
+    background-color: #2d2d2d;
+    border: none;
+    padding: 6px 6px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+QPushButton#tabButton:hover {
+    background-color: #404040;
+}
+
+QPushButton#tabButton:checked {
+    background-color: #ffffff;
+    color: black;
+    font-weight: bold;
+}
+
+QPushButton#helpButton {
+    min-width: 20px;
+    max-width: 20px;
+    min-height: 20px;
+    max-height: 20px;
+    border-radius: 10px;
+    padding: 0px;
+    padding-bottom: 2px;
+    font-weight: bold;
+}
+
+QPushButton#sidebar_btn {
+    background-color: #2d2d2d;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+QPushButton#sidebar_btn:hover {
+    background-color: #404040;
+}
+
+QPushButton#SettingsButton {
+    font-weight: bold;
+}
+
+QMenu {
+    padding-left: 10px;
+    padding-right: 0px;
+}
+
+        
+/* Racket Page + Cards */
+
+QLabel#cardTitle {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: none;
+}
+
+QLabel#cardLine {
+background-color: none;
+}
+
+QLabel#materialInfoName {
+    background-color: none;
+}
+
+QLabel#materialInfoCount {
+    min-width: 28px;
+    background-color: #404040;
+    border-radius: 10px;
+    padding: 4px 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+QFrame#materialInfoRow {
+    background-color: #383838;
+    border-radius: 8px;
+}
+
+QFrame#materialInfoRow:hover {
+    background-color: #404040;
+}
+        
+QPushButton#AddButton {
+    background-color: #2d2d2d;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+        
+QPushButton#AddButton:hover {
+    background-color: #404040;
+}
+        
+QPushButton#AddButton:checked {
+    background-color: #ffffff;
+    color: black;
+    font-weight: bold;
+}
+
+QFrame#racketCard {
+    background-color: #2d2d2d;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+QFrame#infoCard {
+    background-color: #2d2d2d;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+QFrame#racketCardActive {
+    background-color: #2d2d2d;
+    border: 2px solid #43c224;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+QFrame#racketCard:hover {
+    background-color: #404040;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+QFrame#racketCardActive:hover {
+    background-color: #404040;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+QMenu {
+    padding-left: 20px;
+    padding-right: 0px;
+}
+
+
+/* Help popup */
+
+QDialog {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+QLabel {
+    color: white;
+}
+
+QLabel#helpTitle {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+QLabel#description {
+    font-size: 13px;
+}
+
+QPushButton#helpCloseButton {
+    background-color: #2d2d2d;
+    color: white;
+    border: none;
+    padding-bottom: 2px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+QPushButton#helpCloseButton:hover {
+    background-color: #404040;
+}
+
+QSpinBox {
+    background-color: #2d2d2d;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 10px;
+    padding: 2px;
+    font-size: 22pt;
+    font-weight: bold;
+    selection-background-color: #2d2d2d;
+}
+
+QSpinBox#playtimeHours::up-button,
+QSpinBox#playtimeHours::down-button,
+QSpinBox#playtimeMinutes::up-button,
+QSpinBox#playtimeMinutes::down-button {
+    width: 0px;
+    height: 0px;
+    border: none;
+}
+
+QLabel#timeInputColon {
+    background: transparent;
+    font-size: 24pt;
+    font-weight: bold;
+}
+
+QPushButton#editButton {
+    icon-size: 24px;
+    background-color: none;
+    padding: 2px;
+}
+
+
+QFrame#statisticsCard {
+    background-color: #2d2d2d;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+QFrame#statisticsCard:hover {
+    background-color: #404040;
+}
